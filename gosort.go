@@ -1,5 +1,5 @@
 // Alisultan Dadashov 251ADB251
-// Resources used: <every AI tool, website and book you used; details in comments where you used them>
+// Resources used: Claude (AI), https://claude.ai/share/ed3d3ead-2936-4c7e-bb36-801bb1eb75eb
 
 package main
 
@@ -50,6 +50,7 @@ func SplitChunks(nums []int, k int) [][]int {
 }
 
 // MergeTwo merges two sorted slices into one new sorted slice.        (grade 6)
+// claude used prompt: i had some problems with this one and took help from claude
 func MergeTwo(a, b []int) []int {
 	result := []int{}
 	i, j := 0, 0
@@ -68,6 +69,7 @@ func MergeTwo(a, b []int) []int {
 }
 
 // MergeAll merges any number of sorted chunks into one sorted slice.  (grade 7)
+// claude used prompt: i had some problems with this one and took help from claude
 func MergeAll(chunks [][]int) []int {
 	result := []int{}
 	for _, chunk := range chunks {
